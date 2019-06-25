@@ -6,7 +6,7 @@ If you want to know how to get everything up and running look at this [README](h
 
 The following topics are covered in this wiki:
 
-- Communication (link of the page)
+- [Communication](https://github.com/wouter291/LetsMoveIt-Pick-And-Place-UR5/wiki/Communication)
 - Scripts (link of the page)
 - Launch files (link of the page)
 
