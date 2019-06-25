@@ -8,5 +8,5 @@ The following topics are covered in this wiki:
 
 - [Communication](https://github.com/wouter291/LetsMoveIt-Pick-And-Place-UR5/wiki/Communication)
 - [Move script](https://github.com/wouter291/LetsMoveIt-Pick-And-Place-UR5/wiki/Move-script)
-- [Launch file] (https://github.com/wouter291/LetsMoveIt-Pick-And-Place-UR5/wiki/Launch-file)
+- [Launch file](https://github.com/wouter291/LetsMoveIt-Pick-And-Place-UR5/wiki/Launch-file)
 
