@@ -1,0 +1,12 @@
+# Welcome to the LetsMoveIt-Pick-And-Place-UR5 wiki!
+
+### This wiki gives you more insight in the Let's Move It package.
+
+If you want to know how to get everything up and running look at this [README](https://github.com/wouter291/LetsMoveIt-Pick-And-Place-UR5/blob/master/README.md).
+
+The following topics are covered in this wiki:
+
+- Communication (link of the page)
+- Scripts (link of the page)
+- Launch files (link of the page)
+
